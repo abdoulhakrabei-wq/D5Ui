@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@drawable/widget_card_bg" android:clipChildren="false" android:clipToPadding="false" android:layout_width="260.0dp" android:layout_height="95.0dp" android:layout_marginHorizontal="6.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_gravity="end|top" android:id="@id/btn_widget_delete" android:background="@drawable/widget_delete_bg" android:padding="4.0dp" android:visibility="gone" android:layout_width="24.0dp" android:layout_height="24.0dp" android:layout_marginTop="-3.0dp" android:src="@drawable/ic_widget_delete" android:scaleType="centerInside" android:layout_marginEnd="-3.0dp" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:padding="12.0dp" android:layout_width="match_parent" android:layout_height="match_parent">
+        <TextView android:textSize="15.0sp" android:textColor="#eeffffff" android:id="@id/tv_energy_battery" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Battery --% : -- km" android:maxLines="1" />
+        <TextView android:textSize="15.0sp" android:textColor="#eeffffff" android:id="@id/tv_energy_fuel" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="Fuel --% : -- km" android:maxLines="1" />
+        <TextView android:id="@id/tv_energy_elec_range" android:visibility="gone" android:layout_width="0.0dp" android:layout_height="0.0dp" />
+        <TextView android:id="@id/tv_energy_fuel_range" android:visibility="gone" android:layout_width="0.0dp" android:layout_height="0.0dp" />
+        <TextView android:id="@id/tv_energy_mileage" android:visibility="gone" android:layout_width="0.0dp" android:layout_height="0.0dp" />
+    </LinearLayout>
+</FrameLayout>

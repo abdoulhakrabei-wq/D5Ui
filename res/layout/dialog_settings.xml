@@ -1,0 +1,297 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="#99000000" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:layout_gravity="center" android:orientation="horizontal" android:id="@id/settings_main_container" android:layout_width="720.0dp" android:layout_height="520.0dp" android:elevation="8.0dp">
+        <LinearLayout android:orientation="vertical" android:id="@id/nav_menu_container" android:paddingTop="16.0dp" android:paddingBottom="16.0dp" android:layout_width="160.0dp" android:layout_height="match_parent">
+            <TextView android:textSize="18.0sp" android:textStyle="bold" android:id="@id/tv_settings_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="20.0dp" android:text="@string/d5_settings" android:layout_marginStart="20.0dp" />
+            <ScrollView android:scrollbars="none" android:layout_width="match_parent" android:layout_height="match_parent">
+                <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <FrameLayout android:id="@id/nav_basic" android:background="?android:selectableItemBackground" android:layout_width="match_parent" android:layout_height="48.0dp">
+                        <View android:layout_gravity="start|center" android:id="@id/nav_indicator_basic" android:visibility="visible" android:layout_width="3.0dp" android:layout_height="24.0dp" android:layout_marginStart="12.0dp" />
+                        <TextView android:textSize="14.0sp" android:layout_gravity="center_vertical" android:id="@id/tv_nav_basic" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/d5_basic" android:layout_marginStart="22.0dp" />
+                    </FrameLayout>
+                    <FrameLayout android:id="@id/nav_language" android:background="?android:selectableItemBackground" android:layout_width="match_parent" android:layout_height="48.0dp">
+                        <View android:layout_gravity="start|center" android:id="@id/nav_indicator_language" android:visibility="invisible" android:layout_width="3.0dp" android:layout_height="24.0dp" android:layout_marginStart="12.0dp" />
+                        <TextView android:textSize="14.0sp" android:layout_gravity="center_vertical" android:id="@id/tv_nav_language" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/d5_language" android:layout_marginStart="22.0dp" />
+                    </FrameLayout>
+                    <FrameLayout android:id="@id/nav_widget" android:background="?android:selectableItemBackground" android:layout_width="match_parent" android:layout_height="48.0dp">
+                        <View android:layout_gravity="start|center" android:id="@id/nav_indicator_widget" android:visibility="invisible" android:layout_width="3.0dp" android:layout_height="24.0dp" android:layout_marginStart="12.0dp" />
+                        <TextView android:textSize="14.0sp" android:layout_gravity="center_vertical" android:id="@id/tv_nav_widget" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/d5_widgets" android:layout_marginStart="22.0dp" />
+                    </FrameLayout>
+                    <FrameLayout android:id="@id/nav_theme" android:background="?android:selectableItemBackground" android:layout_width="match_parent" android:layout_height="48.0dp">
+                        <View android:layout_gravity="start|center" android:id="@id/nav_indicator_theme" android:visibility="invisible" android:layout_width="3.0dp" android:layout_height="24.0dp" android:layout_marginStart="12.0dp" />
+                        <TextView android:textSize="14.0sp" android:layout_gravity="center_vertical" android:id="@id/tv_nav_theme" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/d5_themes" android:layout_marginStart="22.0dp" />
+                    </FrameLayout>
+                    <FrameLayout android:id="@id/nav_system" android:background="?android:selectableItemBackground" android:layout_width="match_parent" android:layout_height="48.0dp">
+                        <View android:layout_gravity="start|center" android:id="@id/nav_indicator_system" android:visibility="invisible" android:layout_width="3.0dp" android:layout_height="24.0dp" android:layout_marginStart="12.0dp" />
+                        <TextView android:textSize="14.0sp" android:layout_gravity="center_vertical" android:id="@id/tv_nav_system" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/d5_system" android:layout_marginStart="22.0dp" />
+                    </FrameLayout>
+                    <FrameLayout android:id="@id/nav_swc" android:background="?android:selectableItemBackground" android:layout_width="match_parent" android:layout_height="48.0dp">
+                        <View android:layout_gravity="start|center" android:id="@id/nav_indicator_swc" android:visibility="invisible" android:layout_width="3.0dp" android:layout_height="24.0dp" android:layout_marginStart="12.0dp" />
+                        <TextView android:textSize="14.0sp" android:layout_gravity="center_vertical" android:id="@id/tv_nav_swc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/d5_steering" android:layout_marginStart="22.0dp" />
+                    </FrameLayout>
+                    <FrameLayout android:id="@id/nav_tts" android:background="?android:selectableItemBackground" android:layout_width="match_parent" android:layout_height="48.0dp">
+                        <View android:layout_gravity="start|center" android:id="@id/nav_indicator_tts" android:visibility="invisible" android:layout_width="3.0dp" android:layout_height="24.0dp" android:layout_marginStart="12.0dp" />
+                        <TextView android:textSize="14.0sp" android:layout_gravity="center_vertical" android:id="@id/tv_nav_tts" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/d5_speech" android:layout_marginStart="22.0dp" />
+                    </FrameLayout>
+                    <FrameLayout android:id="@id/nav_turn_signal" android:background="?android:selectableItemBackground" android:layout_width="match_parent" android:layout_height="48.0dp">
+                        <View android:layout_gravity="start|center" android:id="@id/nav_indicator_turn_signal" android:visibility="invisible" android:layout_width="3.0dp" android:layout_height="24.0dp" android:layout_marginStart="12.0dp" />
+                        <TextView android:textSize="14.0sp" android:layout_gravity="center_vertical" android:id="@id/tv_nav_turn_signal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/d5_other" android:layout_marginStart="22.0dp" />
+                    </FrameLayout>
+                    <FrameLayout android:id="@id/nav_about" android:background="?android:selectableItemBackground" android:layout_width="match_parent" android:layout_height="48.0dp">
+                        <View android:layout_gravity="start|center" android:id="@id/nav_indicator_about" android:visibility="invisible" android:layout_width="3.0dp" android:layout_height="24.0dp" android:layout_marginStart="12.0dp" />
+                        <TextView android:textSize="14.0sp" android:layout_gravity="center_vertical" android:id="@id/tv_nav_about" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/d5_about" android:layout_marginStart="22.0dp" />
+                    </FrameLayout>
+                </LinearLayout>
+            </ScrollView>
+        </LinearLayout>
+        <FrameLayout android:id="@id/settings_content_container" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0">
+            <ScrollView android:id="@id/page_basic" android:visibility="visible" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+                <LinearLayout android:orientation="vertical" android:padding="24.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <TextView android:textSize="18.0sp" android:textStyle="bold" android:id="@id/tv_page_basic_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="20.0dp" android:text="@string/d5_basic" />
+                    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="?android:selectableItemBackground" android:paddingLeft="12.0dp" android:paddingRight="12.0dp" android:layout_width="match_parent" android:layout_height="52.0dp" android:layout_marginBottom="4.0dp" android:paddingHorizontal="12.0dp">
+                        <TextView android:textSize="14.0sp" android:id="@id/tv_clock_label" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/d5_clock_visible" android:layout_weight="1.0" />
+                        <Switch android:id="@id/switch_clock" android:layout_width="50.0dp" android:layout_height="28.0dp" android:thumb="@drawable/switch_thumb" android:track="@drawable/switch_track" />
+                        <View android:layout_width="12.0dp" android:layout_height="0.0dp" />
+                    </LinearLayout>
+                    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="?android:selectableItemBackground" android:paddingLeft="12.0dp" android:paddingRight="12.0dp" android:layout_width="match_parent" android:layout_height="52.0dp" android:layout_marginBottom="4.0dp" android:paddingHorizontal="12.0dp">
+                        <TextView android:textSize="14.0sp" android:id="@id/tv_clock_format_label" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/d5_clock_format" android:layout_weight="1.0" />
+                        <TextView android:textSize="13.0sp" android:id="@id/clock_format_left" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="12" android:layout_marginEnd="8.0dp" />
+                        <Switch android:id="@id/switch_clock_format" android:layout_width="50.0dp" android:layout_height="28.0dp" android:thumb="@drawable/switch_thumb" android:track="@drawable/switch_track" />
+                        <View android:layout_width="12.0dp" android:layout_height="0.0dp" />
+                        <TextView android:textSize="13.0sp" android:id="@id/clock_format_right" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="24" android:layout_marginEnd="8.0dp" />
+                    </LinearLayout>
+                    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="?android:selectableItemBackground" android:paddingLeft="12.0dp" android:paddingRight="12.0dp" android:layout_width="match_parent" android:layout_height="52.0dp" android:layout_marginBottom="4.0dp" android:paddingHorizontal="12.0dp">
+                        <TextView android:textSize="14.0sp" android:id="@id/tv_tyre_unit_label" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/d5_tyre_unit" android:layout_weight="1.0" />
+                        <TextView android:textSize="13.0sp" android:id="@id/tyre_unit_left" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="kPa" android:layout_marginEnd="8.0dp" />
+                        <Switch android:id="@id/switch_tyre_unit" android:layout_width="50.0dp" android:layout_height="28.0dp" android:thumb="@drawable/switch_thumb" android:track="@drawable/switch_track" />
+                        <View android:layout_width="12.0dp" android:layout_height="0.0dp" />
+                        <TextView android:textSize="13.0sp" android:id="@id/tyre_unit_right" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="psi" android:layout_marginEnd="8.0dp" />
+                    </LinearLayout>
+                    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="?android:selectableItemBackground" android:paddingLeft="12.0dp" android:paddingRight="12.0dp" android:layout_width="match_parent" android:layout_height="52.0dp" android:layout_marginBottom="4.0dp" android:paddingHorizontal="12.0dp">
+                        <TextView android:textSize="14.0sp" android:id="@id/tv_landscape_label" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/d5_landscape" android:layout_weight="1.0" />
+                        <Switch android:id="@id/switch_force_landscape" android:layout_width="50.0dp" android:layout_height="28.0dp" android:thumb="@drawable/switch_thumb" android:track="@drawable/switch_track" />
+                        <View android:layout_width="12.0dp" android:layout_height="0.0dp" />
+                    </LinearLayout>
+                    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="?android:selectableItemBackground" android:paddingLeft="12.0dp" android:paddingRight="12.0dp" android:layout_width="match_parent" android:layout_height="52.0dp" android:layout_marginBottom="4.0dp" android:paddingHorizontal="12.0dp">
+                        <TextView android:textSize="14.0sp" android:id="@id/tv_instrument_label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/d5_instrument_auto" />
+                        <ImageView android:id="@id/btn_instrument_nav_info" android:background="?android:selectableItemBackgroundBorderless" android:padding="2.0dp" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/ic_wallpaper_info" android:scaleType="fitCenter" android:contentDescription="@string/d5_hint" android:layout_marginStart="6.0dp" />
+                        <Button android:textSize="12.0sp" android:textColor="#ffffff" android:id="@id/btn_instrument_nav_trigger" android:background="@drawable/qs_tile_bg_on" android:padding="0.0dp" android:layout_width="64.0dp" android:layout_height="28.0dp" android:minWidth="0.0dp" android:text="@string/d5_trigger" android:layout_marginStart="8.0dp" />
+                        <View android:layout_width="0.0dp" android:layout_height="0.0dp" android:layout_weight="1.0" />
+                        <Switch android:id="@id/switch_instrument_nav" android:layout_width="50.0dp" android:layout_height="28.0dp" android:thumb="@drawable/switch_thumb" android:track="@drawable/switch_track" />
+                        <View android:layout_width="12.0dp" android:layout_height="0.0dp" />
+                    </LinearLayout>
+                    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="?android:selectableItemBackground" android:paddingLeft="12.0dp" android:paddingRight="12.0dp" android:layout_width="match_parent" android:layout_height="52.0dp" android:layout_marginBottom="4.0dp" android:paddingHorizontal="12.0dp">
+                        <TextView android:textSize="14.0sp" android:id="@id/tv_anim_label" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/d5_disable_animations" android:layout_weight="1.0" />
+                        <Switch android:id="@id/switch_disable_anim" android:layout_width="50.0dp" android:layout_height="28.0dp" android:thumb="@drawable/switch_thumb" android:track="@drawable/switch_track" />
+                        <View android:layout_width="12.0dp" android:layout_height="0.0dp" />
+                    </LinearLayout>
+                    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="?android:selectableItemBackground" android:paddingLeft="12.0dp" android:paddingRight="12.0dp" android:layout_width="match_parent" android:layout_height="52.0dp" android:layout_marginBottom="4.0dp" android:paddingHorizontal="12.0dp">
+                        <TextView android:textSize="14.0sp" android:id="@id/tv_instrument_music_label" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/d5_instrument_song" android:layout_weight="1.0" />
+                        <Switch android:id="@id/switch_instrument_music" android:layout_width="50.0dp" android:layout_height="28.0dp" android:thumb="@drawable/switch_thumb" android:track="@drawable/switch_track" />
+                        <View android:layout_width="12.0dp" android:layout_height="0.0dp" />
+                    </LinearLayout>
+                    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/btn_check_updates" android:background="?android:selectableItemBackground" android:layout_width="match_parent" android:layout_height="52.0dp" android:layout_marginTop="12.0dp" android:paddingHorizontal="12.0dp">
+                        <TextView android:textSize="14.0sp" android:id="@id/tv_check_updates_label" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/d5_check_updates" android:layout_weight="1.0" />
+                        <ImageView android:layout_width="16.0dp" android:layout_height="16.0dp" android:src="@drawable/widget_arrow_icon" android:scaleType="fitCenter" />
+                    </LinearLayout>
+                </LinearLayout>
+            </ScrollView>
+            <ScrollView android:id="@id/page_language" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+                <LinearLayout android:orientation="vertical" android:padding="24.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <TextView android:textSize="18.0sp" android:textStyle="bold" android:id="@id/tv_page_language_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="12.0dp" android:text="@string/d5_language" />
+                    <TextView android:textSize="14.0sp" android:id="@id/tv_language_description" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="18.0dp" android:text="@string/d5_language_description" />
+                    <RadioButton android:textSize="16.0sp" android:id="@id/language_en" android:layout_width="match_parent" android:layout_height="54.0dp" android:text="English" android:buttonTint="#448def" />
+                    <RadioButton android:textSize="16.0sp" android:id="@id/language_ar" android:layout_width="match_parent" android:layout_height="54.0dp" android:text="العربية" android:buttonTint="#448def" />
+                    <RadioButton android:textSize="16.0sp" android:id="@id/language_zh" android:layout_width="match_parent" android:layout_height="54.0dp" android:text="中文" android:buttonTint="#448def" />
+                </LinearLayout>
+            </ScrollView>
+            <ScrollView android:id="@id/page_theme" android:visibility="gone" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+                <LinearLayout android:orientation="vertical" android:padding="24.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <TextView android:textSize="18.0sp" android:textStyle="bold" android:id="@id/tv_page_theme_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="20.0dp" android:text="@string/d5_themes" />
+                    <TextView android:textSize="16.0sp" android:textStyle="bold" android:id="@id/tv_wallpaper_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="16.0dp" android:text="@string/d5_wallpapers" />
+                    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="?android:selectableItemBackground" android:paddingLeft="12.0dp" android:paddingRight="12.0dp" android:layout_width="match_parent" android:layout_height="52.0dp" android:layout_marginBottom="4.0dp" android:paddingHorizontal="12.0dp">
+                        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/btn_refresh_wallpaper" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0">
+                            <TextView android:textSize="14.0sp" android:id="@id/tv_wallpaper_label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/d5_refresh_wallpaper" />
+                            <ImageView android:id="@id/btn_wallpaper_info" android:background="?android:selectableItemBackgroundBorderless" android:padding="2.0dp" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/ic_wallpaper_info" android:scaleType="fitCenter" android:contentDescription="@string/d5_hint" android:layout_marginStart="6.0dp" />
+                            <View android:layout_width="0.0dp" android:layout_height="0.0dp" android:layout_weight="1.0" />
+                            <ImageView android:layout_width="16.0dp" android:layout_height="16.0dp" android:src="@drawable/widget_arrow_icon" android:scaleType="fitCenter" android:alpha="0.6" />
+                        </LinearLayout>
+                    </LinearLayout>
+                    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/btn_set_wallpaper" android:background="?android:selectableItemBackground" android:paddingLeft="12.0dp" android:paddingRight="12.0dp" android:layout_width="match_parent" android:layout_height="52.0dp" android:layout_marginBottom="4.0dp" android:paddingHorizontal="12.0dp">
+                        <TextView android:textSize="14.0sp" android:id="@id/tv_set_wallpaper_label" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/d5_choose_wallpaper" android:layout_weight="1.0" />
+                        <ImageView android:layout_width="16.0dp" android:layout_height="16.0dp" android:src="@drawable/widget_arrow_icon" android:scaleType="fitCenter" android:alpha="0.6" />
+                    </LinearLayout>
+                    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/layout_dynamic_wallpaper_option" android:background="?android:selectableItemBackground" android:paddingLeft="12.0dp" android:paddingRight="12.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="52.0dp" android:layout_marginBottom="24.0dp" android:paddingHorizontal="12.0dp">
+                        <TextView android:textSize="14.0sp" android:id="@id/tv_dynamic_wallpaper_label" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/d5_dynamic_wallpaper" android:layout_weight="1.0" />
+                        <Switch android:id="@id/switch_dynamic_wallpaper" android:layout_width="50.0dp" android:layout_height="28.0dp" android:thumb="@drawable/switch_thumb" android:track="@drawable/switch_track" />
+                        <View android:layout_width="12.0dp" android:layout_height="0.0dp" />
+                    </LinearLayout>
+                    <TextView android:textSize="16.0sp" android:textStyle="bold" android:id="@id/tv_car_model_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="16.0dp" android:text="@string/d5_car_picture" />
+                    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/btn_car_model_image" android:background="?android:selectableItemBackground" android:paddingLeft="12.0dp" android:paddingRight="12.0dp" android:layout_width="match_parent" android:layout_height="52.0dp" android:layout_marginBottom="24.0dp" android:paddingHorizontal="12.0dp">
+                        <TextView android:textSize="14.0sp" android:id="@id/tv_car_model_label" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/d5_custom_car_picture" android:layout_weight="1.0" />
+                        <ImageView android:id="@id/iv_car_model_preview" android:layout_width="48.0dp" android:layout_height="32.0dp" android:src="@drawable/widget_byd_song" android:scaleType="fitCenter" />
+                        <ImageView android:layout_width="16.0dp" android:layout_height="16.0dp" android:src="@drawable/widget_arrow_icon" android:scaleType="fitCenter" android:alpha="0.6" android:layout_marginStart="8.0dp" />
+                    </LinearLayout>
+                    <TextView android:textSize="16.0sp" android:textStyle="bold" android:id="@id/tv_pip_title" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="16.0dp" android:text="@string/d5_pip" />
+                    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/layout_glass_blur_option" android:background="?android:selectableItemBackground" android:paddingLeft="12.0dp" android:paddingRight="12.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="52.0dp" android:layout_marginBottom="4.0dp" android:paddingHorizontal="12.0dp">
+                        <TextView android:textSize="14.0sp" android:id="@id/tv_glass_blur_label" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/d5_blur" android:layout_weight="1.0" />
+                        <Switch android:id="@id/switch_glass_blur" android:layout_width="50.0dp" android:layout_height="28.0dp" android:thumb="@drawable/switch_thumb" android:track="@drawable/switch_track" />
+                        <View android:layout_width="12.0dp" android:layout_height="0.0dp" />
+                    </LinearLayout>
+                    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/layout_pip_option" android:background="?android:selectableItemBackground" android:paddingLeft="12.0dp" android:paddingRight="12.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="52.0dp" android:layout_marginBottom="4.0dp" android:paddingHorizontal="12.0dp">
+                        <TextView android:textSize="14.0sp" android:id="@id/tv_pip_label" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/d5_pip_enable" android:layout_weight="1.0" />
+                        <Switch android:enabled="true" android:id="@id/switch_pip_enabled" android:layout_width="50.0dp" android:layout_height="28.0dp" android:thumb="@drawable/switch_thumb" android:track="@drawable/switch_track" />
+                        <View android:layout_width="12.0dp" android:layout_height="0.0dp" />
+                    </LinearLayout>
+                </LinearLayout>
+            </ScrollView>
+            <ScrollView android:id="@id/page_system" android:visibility="gone" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+                <LinearLayout android:orientation="vertical" android:padding="24.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <TextView android:textSize="18.0sp" android:textStyle="bold" android:id="@id/tv_page_system_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="20.0dp" android:text="@string/d5_system" />
+                    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="?android:selectableItemBackground" android:paddingLeft="12.0dp" android:paddingRight="12.0dp" android:layout_width="match_parent" android:layout_height="52.0dp" android:layout_marginBottom="4.0dp" android:paddingHorizontal="12.0dp">
+                        <TextView android:textSize="14.0sp" android:id="@id/tv_oem_statusbar_label" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/d5_oem_status" android:layout_weight="1.0" />
+                        <Switch android:id="@id/switch_oem_statusbar" android:layout_width="50.0dp" android:layout_height="28.0dp" android:thumb="@drawable/switch_thumb" android:track="@drawable/switch_track" />
+                        <View android:layout_width="12.0dp" android:layout_height="0.0dp" />
+                    </LinearLayout>
+                    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="?android:selectableItemBackground" android:paddingLeft="12.0dp" android:paddingRight="12.0dp" android:layout_width="match_parent" android:layout_height="52.0dp" android:layout_marginBottom="4.0dp" android:paddingHorizontal="12.0dp">
+                        <TextView android:textSize="14.0sp" android:id="@id/tv_oem_navbar_label" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/d5_oem_nav" android:layout_weight="1.0" />
+                        <Switch android:id="@id/switch_oem_navbar" android:layout_width="50.0dp" android:layout_height="28.0dp" android:thumb="@drawable/switch_thumb" android:track="@drawable/switch_track" />
+                        <View android:layout_width="12.0dp" android:layout_height="0.0dp" />
+                    </LinearLayout>
+                    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="?android:selectableItemBackground" android:paddingLeft="12.0dp" android:paddingRight="12.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_marginBottom="4.0dp" android:paddingHorizontal="12.0dp">
+                        <TextView android:textSize="14.0sp" android:id="@id/tv_oem_control_label" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/d5_oem_control" android:layout_weight="1.0" />
+                        <Switch android:id="@id/switch_oem_real_statusbar" android:layout_width="50.0dp" android:layout_height="28.0dp" android:thumb="@drawable/switch_thumb" android:track="@drawable/switch_track" />
+                        <View android:layout_width="12.0dp" android:layout_height="0.0dp" />
+                    </LinearLayout>
+                    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/btn_fullscreen_apps" android:background="?android:selectableItemBackground" android:paddingLeft="12.0dp" android:paddingRight="12.0dp" android:layout_width="match_parent" android:layout_height="52.0dp" android:layout_marginBottom="4.0dp" android:paddingHorizontal="12.0dp">
+                        <TextView android:textSize="14.0sp" android:id="@id/tv_fullscreen_apps_label" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/d5_fullscreen_apps" android:layout_weight="1.0" />
+                        <ImageView android:layout_width="16.0dp" android:layout_height="16.0dp" android:src="@drawable/widget_arrow_icon" android:scaleType="fitCenter" />
+                    </LinearLayout>
+                    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/btn_statusbar_hidden_apps" android:background="?android:selectableItemBackground" android:paddingLeft="12.0dp" android:paddingRight="12.0dp" android:layout_width="match_parent" android:layout_height="52.0dp" android:layout_marginBottom="4.0dp" android:paddingHorizontal="12.0dp">
+                        <TextView android:textSize="14.0sp" android:id="@id/tv_statusbar_hidden_apps_label" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/d5_hide_status_apps" android:layout_weight="1.0" />
+                        <ImageView android:layout_width="16.0dp" android:layout_height="16.0dp" android:src="@drawable/widget_arrow_icon" android:scaleType="fitCenter" />
+                    </LinearLayout>
+                    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/btn_request_launcher" android:background="?android:selectableItemBackground" android:paddingLeft="12.0dp" android:paddingRight="12.0dp" android:layout_width="match_parent" android:layout_height="52.0dp" android:layout_marginBottom="24.0dp" android:paddingHorizontal="12.0dp">
+                        <TextView android:textSize="14.0sp" android:id="@id/tv_launcher_label" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/d5_home_permission" android:layout_weight="1.0" />
+                        <ImageView android:id="@id/iv_launcher_status" android:layout_width="16.0dp" android:layout_height="16.0dp" android:src="@drawable/widget_arrow_icon" android:scaleType="fitCenter" />
+                    </LinearLayout>
+                </LinearLayout>
+            </ScrollView>
+            <ScrollView android:id="@id/page_turn_signal" android:visibility="gone" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+                <LinearLayout android:orientation="vertical" android:padding="24.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <TextView android:textSize="18.0sp" android:textStyle="bold" android:id="@id/tv_page_turn_signal_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="12.0dp" android:text="@string/d5_other" />
+                    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingLeft="12.0dp" android:paddingRight="12.0dp" android:layout_width="match_parent" android:layout_height="52.0dp" android:layout_marginBottom="4.0dp" android:paddingHorizontal="12.0dp">
+                        <TextView android:textSize="14.0sp" android:id="@id/tv_turn_signal_camera_label" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/d5_camera_turn" android:layout_weight="1.0" />
+                        <Switch android:id="@id/sw_turn_signal_camera" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                    </LinearLayout>
+                    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingLeft="12.0dp" android:paddingRight="12.0dp" android:layout_width="match_parent" android:layout_height="52.0dp" android:layout_marginBottom="4.0dp" android:paddingHorizontal="12.0dp">
+                        <TextView android:textSize="14.0sp" android:id="@id/tv_turn_signal_speed_limit_label" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/d5_speed_trigger" android:layout_weight="1.0" />
+                        <Switch android:id="@id/sw_turn_signal_speed_limit" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                    </LinearLayout>
+                    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingLeft="12.0dp" android:paddingRight="12.0dp" android:layout_width="match_parent" android:layout_height="68.0dp" android:layout_marginBottom="4.0dp" android:paddingHorizontal="12.0dp">
+                        <TextView android:textSize="14.0sp" android:id="@id/tv_turn_signal_speed_threshold_label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/d5_trigger_speed" />
+                        <SeekBar android:id="@id/seekbar_turn_signal_speed_threshold" android:layout_width="0.0dp" android:layout_height="wrap_content" android:max="120" android:layout_weight="1.0" android:layout_marginStart="12.0dp" android:layout_marginEnd="12.0dp" />
+                        <TextView android:textSize="13.0sp" android:gravity="end|center" android:id="@id/tv_turn_signal_speed_threshold_value" android:layout_width="64.0dp" android:layout_height="wrap_content" android:text="10 km/h" />
+                    </LinearLayout>
+                    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/btn_turn_signal_window_adjust" android:background="?android:selectableItemBackground" android:paddingLeft="12.0dp" android:paddingRight="12.0dp" android:layout_width="match_parent" android:layout_height="52.0dp" android:layout_marginBottom="4.0dp" android:paddingHorizontal="12.0dp">
+                        <TextView android:textSize="14.0sp" android:id="@id/tv_turn_signal_window_adjust_label" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/d5_camera_window" android:layout_weight="1.0" />
+                        <ImageView android:enabled="false" android:layout_width="16.0dp" android:layout_height="16.0dp" android:src="@drawable/widget_arrow_icon" android:scaleType="fitCenter" />
+                    </LinearLayout>
+                    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/btn_autostart_app" android:background="?android:selectableItemBackground" android:paddingLeft="12.0dp" android:paddingRight="12.0dp" android:layout_width="match_parent" android:layout_height="52.0dp" android:layout_marginBottom="4.0dp" android:paddingHorizontal="12.0dp">
+                        <TextView android:textSize="14.0sp" android:id="@id/tv_autostart_app_label" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/d5_autostart" android:layout_weight="1.0" />
+                        <TextView android:textSize="12.0sp" android:id="@id/tv_autostart_app_value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/d5_not_set" android:alpha="0.7" android:layout_marginEnd="8.0dp" />
+                        <ImageView android:layout_width="16.0dp" android:layout_height="16.0dp" android:src="@drawable/widget_arrow_icon" android:scaleType="fitCenter" />
+                    </LinearLayout>
+                    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/btn_autostart_return_home" android:background="?android:selectableItemBackground" android:paddingLeft="12.0dp" android:paddingRight="12.0dp" android:layout_width="match_parent" android:layout_height="52.0dp" android:layout_marginBottom="4.0dp" android:paddingHorizontal="12.0dp">
+                        <TextView android:textSize="14.0sp" android:id="@id/tv_autostart_return_home_label" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/d5_return_home" android:layout_weight="1.0" />
+                        <Switch android:id="@id/sw_autostart_return_home" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                    </LinearLayout>
+                    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/btn_autostart_delay" android:background="?android:selectableItemBackground" android:paddingLeft="12.0dp" android:paddingRight="12.0dp" android:layout_width="match_parent" android:layout_height="52.0dp" android:layout_marginBottom="4.0dp" android:paddingHorizontal="12.0dp">
+                        <TextView android:textSize="14.0sp" android:id="@id/tv_autostart_delay_label" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/d5_start_delay" android:layout_weight="1.0" />
+                        <TextView android:textSize="12.0sp" android:id="@id/tv_autostart_delay_value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/d5_six_seconds" android:alpha="0.7" android:layout_marginEnd="8.0dp" />
+                        <ImageView android:layout_width="16.0dp" android:layout_height="16.0dp" android:src="@drawable/widget_arrow_icon" android:scaleType="fitCenter" />
+                    </LinearLayout>
+                </LinearLayout>
+            </ScrollView>
+            <ScrollView android:id="@id/page_about" android:visibility="gone" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+                <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:padding="24.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <TextView android:textSize="16.0sp" android:textStyle="bold" android:id="@id/tv_page_about_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="8.0dp" android:text="@string/d5_about" />
+                    <TextView android:textSize="12.0sp" android:textStyle="bold" android:id="@id/tv_about_version" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="6.0dp" android:text="V1.5" />
+                    <TextView android:textSize="11.0sp" android:gravity="left" android:id="@id/tv_about_desc" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="4.0dp" android:text="@string/d5_about_description" android:lineSpacingExtra="4.0dp" />
+                    <View android:background="#22888888" android:layout_width="match_parent" android:layout_height="1.0dp" android:layout_marginTop="18.0dp" android:layout_marginBottom="14.0dp" />
+                    <TextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="#ff4fc3f7" android:gravity="center" android:id="@id/tv_basra_ev_tech" android:focusable="false" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="12.0dp" android:text="Basra EV Tech" />
+                    <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="#ff4fc3f7" android:gravity="center" android:id="@id/tv_credit_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="تعريب صادق أحمد" />
+                    <TextView android:textSize="13.0sp" android:textStyle="bold" android:textColor="#ffbfefff" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dp" android:text="Improved by @raretiger" />
+                </LinearLayout>
+            </ScrollView>
+            <ScrollView android:id="@id/page_widget" android:visibility="gone" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+                <LinearLayout android:orientation="vertical" android:padding="24.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <TextView android:textSize="18.0sp" android:textStyle="bold" android:id="@id/tv_page_widget_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="20.0dp" android:text="@string/d5_widgets" />
+                    <TextView android:textSize="14.0sp" android:id="@id/tv_map_select_label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="10.0dp" android:text="@string/d5_map_select" />
+                    <Spinner android:id="@id/spinner_map_app" android:background="?android:selectableItemBackground" android:padding="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="60.0dp" />
+                    <View android:background="#22888888" android:layout_width="match_parent" android:layout_height="1.0dp" android:layout_marginTop="16.0dp" android:layout_marginBottom="16.0dp" android:layout_marginVertical="16.0dp" />
+                    <TextView android:textSize="14.0sp" android:id="@id/tv_music_select_label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="10.0dp" android:text="@string/d5_music_select" />
+                    <Spinner android:id="@id/spinner_music_app" android:background="?android:selectableItemBackground" android:padding="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="60.0dp" />
+                    <TextView android:textSize="14.0sp" android:id="@id/tv_custom_music_pkg_label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:layout_marginBottom="8.0dp" android:text="@string/d5_custom_music" />
+                    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <EditText android:textSize="13.0sp" android:textColor="#ffffff" android:id="@id/et_custom_music_pkg" android:background="@drawable/qs_tile_bg_off" android:paddingLeft="12.0dp" android:paddingRight="12.0dp" android:layout_width="0.0dp" android:layout_height="48.0dp" android:hint="@string/d5_music_package_hint" android:layout_weight="1.0" android:paddingHorizontal="12.0dp" />
+                        <Button android:textSize="12.0sp" android:textColor="#ffffff" android:id="@id/btn_save_custom_music_pkg" android:background="@drawable/qs_tile_bg_on" android:layout_width="60.0dp" android:layout_height="48.0dp" android:text="@string/d5_save" android:layout_marginStart="8.0dp" />
+                    </LinearLayout>
+                </LinearLayout>
+            </ScrollView>
+            <ScrollView android:id="@id/page_swc" android:visibility="gone" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+                <LinearLayout android:orientation="vertical" android:id="@id/swc_settings_container" android:padding="24.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <TextView android:textSize="18.0sp" android:textStyle="bold" android:id="@id/tv_page_swc_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="12.0dp" android:text="@string/d5_steering_title" />
+                    <TextView android:textSize="12.0sp" android:id="@id/tv_swc_desc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="16.0dp" android:text="@string/d5_steering_desc" android:alpha="0.6" />
+                    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="?android:selectableItemBackground" android:paddingLeft="12.0dp" android:paddingRight="12.0dp" android:layout_width="match_parent" android:layout_height="48.0dp" android:layout_marginBottom="12.0dp" android:paddingHorizontal="12.0dp">
+                        <TextView android:textSize="14.0sp" android:id="@id/tv_swc_360_label" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/d5_360_steering" android:layout_weight="1.0" />
+                        <Switch android:id="@id/switch_swc_360" android:layout_width="50.0dp" android:layout_height="28.0dp" android:thumb="@drawable/switch_thumb" android:track="@drawable/switch_track" />
+                    </LinearLayout>
+                    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="?android:selectableItemBackground" android:paddingLeft="12.0dp" android:paddingRight="12.0dp" android:layout_width="match_parent" android:layout_height="48.0dp" android:layout_marginBottom="12.0dp" android:paddingHorizontal="12.0dp">
+                        <TextView android:textSize="14.0sp" android:id="@id/tv_swc_enable_label" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/d5_steering_enable" android:layout_weight="1.0" />
+                        <Switch android:id="@id/switch_swc_enable" android:layout_width="50.0dp" android:layout_height="28.0dp" android:thumb="@drawable/switch_thumb" android:track="@drawable/switch_track" />
+                    </LinearLayout>
+                    <LinearLayout android:orientation="vertical" android:id="@id/swc_keys_container" android:layout_width="match_parent" android:layout_height="wrap_content" />
+                </LinearLayout>
+            </ScrollView>
+            <ScrollView android:id="@id/page_tts" android:visibility="gone" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+                <LinearLayout android:orientation="vertical" android:padding="24.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <TextView android:textSize="18.0sp" android:textStyle="bold" android:id="@id/tv_page_tts_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="12.0dp" android:text="@string/d5_speech_settings" />
+                    <TextView android:textSize="12.0sp" android:id="@id/tv_tts_desc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="16.0dp" android:text="@string/d5_speech_desc" android:alpha="0.6" />
+                    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingLeft="12.0dp" android:paddingRight="12.0dp" android:layout_width="match_parent" android:layout_height="64.0dp" android:layout_marginBottom="12.0dp" android:paddingHorizontal="12.0dp">
+                        <TextView android:textSize="14.0sp" android:id="@id/tv_tts_volume_label" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/d5_speech_volume" android:layout_weight="1.0" />
+                        <SeekBar android:id="@id/seekbar_tts_volume" android:layout_width="220.0dp" android:layout_height="wrap_content" android:max="200" android:progress="100" />
+                        <TextView android:textSize="13.0sp" android:gravity="end|center" android:id="@id/tv_tts_volume_value" android:layout_width="56.0dp" android:layout_height="wrap_content" android:text="100%" />
+                    </LinearLayout>
+                    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="?android:selectableItemBackground" android:paddingLeft="12.0dp" android:paddingRight="12.0dp" android:layout_width="match_parent" android:layout_height="48.0dp" android:layout_marginBottom="12.0dp" android:paddingHorizontal="12.0dp">
+                        <TextView android:textSize="14.0sp" android:id="@id/tv_gear_prompt_enabled_label" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/d5_gear_announce" android:layout_weight="1.0" />
+                        <Switch android:id="@id/switch_gear_prompt_enabled" android:layout_width="50.0dp" android:layout_height="28.0dp" android:thumb="@drawable/switch_thumb" android:track="@drawable/switch_track" />
+                    </LinearLayout>
+                    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="?android:selectableItemBackground" android:paddingLeft="12.0dp" android:paddingRight="12.0dp" android:layout_width="match_parent" android:layout_height="48.0dp" android:layout_marginBottom="12.0dp" android:paddingHorizontal="12.0dp">
+                        <TextView android:textSize="14.0sp" android:id="@id/tv_door_prompt_enabled_label" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/d5_door_announce" android:layout_weight="1.0" />
+                        <Switch android:id="@id/switch_door_prompt_enabled" android:layout_width="50.0dp" android:layout_height="28.0dp" android:thumb="@drawable/switch_thumb" android:track="@drawable/switch_track" />
+                    </LinearLayout>
+                    <View android:background="#22888888" android:layout_width="match_parent" android:layout_height="1.0dp" android:layout_marginTop="16.0dp" android:layout_marginBottom="16.0dp" android:layout_marginVertical="16.0dp" />
+                    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingLeft="12.0dp" android:paddingRight="12.0dp" android:layout_width="match_parent" android:layout_height="52.0dp" android:layout_marginBottom="4.0dp" android:paddingHorizontal="12.0dp">
+                        <TextView android:textSize="14.0sp" android:id="@id/tv_click_sound_label" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/d5_click_sound" android:layout_weight="1.0" />
+                        <Switch android:id="@id/sw_click_sound" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                    </LinearLayout>
+                    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/layout_click_sound_volume" android:paddingLeft="12.0dp" android:paddingRight="12.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="52.0dp" android:layout_marginBottom="4.0dp" android:paddingHorizontal="12.0dp">
+                        <TextView android:textSize="14.0sp" android:id="@id/tv_click_sound_volume_label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/d5_sound_volume" />
+                        <SeekBar android:id="@id/seekbar_click_sound_volume" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginLeft="12.0dp" android:layout_marginRight="12.0dp" android:max="100" android:progress="50" android:layout_weight="1.0" android:layout_marginHorizontal="12.0dp" />
+                        <TextView android:textSize="12.0sp" android:gravity="end" android:id="@id/tv_click_sound_volume_value" android:layout_width="40.0dp" android:layout_height="wrap_content" android:text="50%" />
+                    </LinearLayout>
+                </LinearLayout>
+            </ScrollView>
+        </FrameLayout>
+    </LinearLayout>
+    <FrameLayout android:id="@id/arabic_credit_notice" android:background="#bb000000" android:visibility="gone" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:background="#ff263443" android:padding="24.0dp" android:layout_width="380.0dp" android:layout_height="wrap_content">
+            <TextView android:textSize="20.0sp" android:textStyle="bold" android:textColor="#ffffffff" android:gravity="center" android:id="@id/arabic_credit_text" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="تم التعريب بواسطة صادق أحمد" />
+            <TextView android:textSize="16.0sp" android:textColor="#ff4fc3f7" android:gravity="center" android:id="@id/arabic_credit_name" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:text="تعريب صادق أحمد" />
+            <ImageView android:id="@id/arabic_credit_qr" android:background="#ffffffff" android:padding="4.0dp" android:layout_width="160.0dp" android:layout_height="160.0dp" android:layout_marginTop="12.0dp" android:src="@drawable/ic_credit_qr" android:scaleType="fitCenter" />
+            <Button android:textColor="#ffffffff" android:id="@id/arabic_credit_close" android:background="@drawable/qs_tile_bg_on" android:layout_width="160.0dp" android:layout_height="48.0dp" android:layout_marginTop="18.0dp" android:text="إغلاق" />
+        </LinearLayout>
+    </FrameLayout>
+</FrameLayout>

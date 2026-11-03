@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/vehicle_panel_root" android:background="#80000000" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:ns1="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="horizontal" android:id="@id/vehicle_content" android:paddingTop="16.0dp" android:paddingBottom="12.0dp" android:layout_width="match_parent" android:layout_height="match_parent" android:paddingStart="32.0dp" android:paddingEnd="32.0dp">
+        <LinearLayout android:orientation="vertical" android:paddingLeft="20.0dp" android:paddingRight="20.0dp" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0" android:paddingHorizontal="20.0dp">
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8.0dp">
+                <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="#ffffff" android:id="@id/tv_panel_title" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/d5_vehicle_controls" android:layout_weight="1.0" />
+                <ImageView android:id="@id/btn_edit_controls" android:background="@android:color/transparent" android:padding="4.0dp" android:layout_width="28.0dp" android:layout_height="28.0dp" android:src="@drawable/ic_settings" android:scaleType="fitCenter" android:contentDescription="@string/d5_edit" android:layout_marginEnd="8.0dp" />
+                <TextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="#ff29b6f6" android:layout_gravity="center_vertical" android:id="@id/btn_close_panel" android:background="@android:color/transparent" android:paddingLeft="12.0dp" android:paddingTop="6.0dp" android:paddingRight="12.0dp" android:paddingBottom="6.0dp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/d5_done" android:contentDescription="@string/d5_done" android:paddingHorizontal="12.0dp" android:paddingVertical="6.0dp" />
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:id="@id/vehicle_mode_cards" android:layout_width="match_parent" android:layout_height="76.0dp" android:layout_marginBottom="8.0dp">
+                <androidx.cardview.widget.CardView android:id="@id/card_energy_mode" android:visibility="gone" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0" android:layout_marginEnd="4.0dp" ns1:cardBackgroundColor="#33ffffff" ns1:cardCornerRadius="10.0dp" ns1:cardElevation="0.0dp" ns1:cardMaxElevation="0.0dp">
+                    <LinearLayout android:gravity="center" android:orientation="vertical" android:paddingLeft="6.0dp" android:paddingTop="6.0dp" android:paddingRight="6.0dp" android:paddingBottom="6.0dp" android:layout_width="match_parent" android:layout_height="match_parent" android:paddingHorizontal="6.0dp" android:paddingVertical="6.0dp">
+                        <ImageView android:id="@id/iv_energy_mode_icon" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/ic_mode_energy_lightning" android:scaleType="fitCenter" />
+                        <TextView android:textSize="10.0sp" android:textColor="#ccffffff" android:gravity="center" android:id="@id/tv_energy_mode_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="@string/d5_energy_mode" android:singleLine="true" android:includeFontPadding="false" />
+                        <TextView android:textSize="11.0sp" android:textStyle="bold" android:textColor="#ffffffff" android:gravity="center" android:id="@id/tv_energy_mode_value" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:text="--" android:singleLine="true" android:includeFontPadding="false" />
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+                <androidx.cardview.widget.CardView android:id="@id/card_operation_mode" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0" ns1:cardBackgroundColor="#33ffffff" ns1:cardCornerRadius="10.0dp" ns1:cardElevation="0.0dp" ns1:cardMaxElevation="0.0dp">
+                    <LinearLayout android:gravity="center" android:orientation="vertical" android:paddingLeft="6.0dp" android:paddingTop="6.0dp" android:paddingRight="6.0dp" android:paddingBottom="6.0dp" android:layout_width="match_parent" android:layout_height="match_parent" android:paddingHorizontal="6.0dp" android:paddingVertical="6.0dp">
+                        <ImageView android:id="@id/iv_operation_mode_icon" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/ic_mode_drive_car" android:scaleType="fitCenter" />
+                        <TextView android:textSize="10.0sp" android:textColor="#ccffffff" android:gravity="center" android:id="@id/tv_operation_mode_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="@string/d5_drive_mode" android:singleLine="true" android:includeFontPadding="false" />
+                        <TextView android:textSize="11.0sp" android:textStyle="bold" android:textColor="#ffffffff" android:gravity="center" android:id="@id/tv_operation_mode_value" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:text="--" android:singleLine="true" android:includeFontPadding="false" />
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+                <androidx.cardview.widget.CardView android:id="@id/card_road_surface_mode" android:visibility="gone" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0" android:layout_marginStart="4.0dp" ns1:cardBackgroundColor="#33ffffff" ns1:cardCornerRadius="10.0dp" ns1:cardElevation="0.0dp" ns1:cardMaxElevation="0.0dp">
+                    <LinearLayout android:gravity="center" android:orientation="vertical" android:paddingLeft="6.0dp" android:paddingTop="6.0dp" android:paddingRight="6.0dp" android:paddingBottom="6.0dp" android:layout_width="match_parent" android:layout_height="match_parent" android:paddingHorizontal="6.0dp" android:paddingVertical="6.0dp">
+                        <ImageView android:id="@id/iv_road_surface_mode_icon" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/ic_mode_road_mountain" android:scaleType="fitCenter" />
+                        <TextView android:textSize="10.0sp" android:textColor="#ccffffff" android:gravity="center" android:id="@id/tv_road_surface_mode_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="@string/d5_road_mode" android:singleLine="true" android:includeFontPadding="false" />
+                        <TextView android:textSize="11.0sp" android:textStyle="bold" android:textColor="#ffffffff" android:gravity="center" android:id="@id/tv_road_surface_mode_value" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:text="--" android:singleLine="true" android:includeFontPadding="false" />
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+            </LinearLayout>
+            <androidx.recyclerview.widget.RecyclerView android:scrollbarStyle="outsideOverlay" android:id="@id/rv_vehicle_controls" android:paddingBottom="4.0dp" android:scrollbars="vertical" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0" android:fadeScrollbars="true" android:overScrollMode="ifContentScrolls" android:nestedScrollingEnabled="true" />
+        </LinearLayout>
+        <View android:background="#33ffffff" android:layout_width="1.0dp" android:layout_height="match_parent" android:layout_marginLeft="16.0dp" android:layout_marginRight="16.0dp" android:layout_marginHorizontal="16.0dp" />
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0">
+            <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="#ffffff" android:layout_gravity="start" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="8.0dp" android:text="@string/d5_vehicle_info" />
+            <ImageView android:id="@id/iv_vehicle_model" android:layout_width="match_parent" android:layout_height="0.0dp" android:src="@drawable/widget_byd_song" android:scaleType="fitCenter" android:layout_weight="1.0" />
+            <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.5">
+                <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="4.0dp">
+                    <LinearLayout android:gravity="center" android:orientation="vertical" android:background="@drawable/vehicle_info_card_bg" android:padding="6.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                        <TextView android:textSize="10.0sp" android:textColor="#99ffffff" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/d5_total_range" />
+                        <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="#ffffff" android:id="@id/tv_range" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="-- km" />
+                    </LinearLayout>
+                    <View android:layout_width="4.0dp" android:layout_height="0.0dp" />
+                    <LinearLayout android:gravity="center" android:orientation="vertical" android:background="@drawable/vehicle_info_card_bg" android:padding="6.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                        <TextView android:textSize="10.0sp" android:textColor="#99ffffff" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/d5_electric_mileage" />
+                        <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="#ffffff" android:id="@id/tv_elec_range" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="-- km" />
+                    </LinearLayout>
+                    <View android:layout_width="4.0dp" android:layout_height="0.0dp" />
+                    <LinearLayout android:gravity="center" android:orientation="vertical" android:background="@drawable/vehicle_info_card_bg" android:padding="6.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                        <TextView android:textSize="10.0sp" android:textColor="#99ffffff" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/d5_fuel_mileage" />
+                        <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="#ffffff" android:id="@id/tv_fuel_range" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="-- km" />
+                    </LinearLayout>
+                </LinearLayout>
+                <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="4.0dp">
+                    <LinearLayout android:gravity="center" android:orientation="vertical" android:background="@drawable/vehicle_info_card_bg" android:padding="6.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                        <TextView android:textSize="10.0sp" android:textColor="#99ffffff" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/d5_odometer" />
+                        <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="#ffffff" android:id="@id/tv_mileage" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="-- km" />
+                    </LinearLayout>
+                    <View android:layout_width="4.0dp" android:layout_height="0.0dp" />
+                    <LinearLayout android:gravity="center" android:orientation="vertical" android:background="@drawable/vehicle_info_card_bg" android:padding="6.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                        <TextView android:textSize="10.0sp" android:textColor="#99ffffff" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/d5_ev_mileage" />
+                        <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="#ffffff" android:id="@id/tv_ev_mileage" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="-- km" />
+                    </LinearLayout>
+                    <View android:layout_width="4.0dp" android:layout_height="0.0dp" />
+                    <LinearLayout android:gravity="center" android:orientation="vertical" android:background="@drawable/vehicle_info_card_bg" android:padding="6.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                        <TextView android:textSize="10.0sp" android:textColor="#99ffffff" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/d5_hev_mileage" />
+                        <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="#ffffff" android:id="@id/tv_hev_mileage" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="-- km" />
+                    </LinearLayout>
+                </LinearLayout>
+                <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="4.0dp">
+                    <LinearLayout android:gravity="center" android:orientation="vertical" android:background="@drawable/vehicle_info_card_bg" android:padding="6.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                        <TextView android:textSize="10.0sp" android:textColor="#99ffffff" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/d5_average_energy" />
+                        <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="#ffffff" android:id="@id/tv_consumption" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="-- kWh" />
+                    </LinearLayout>
+                    <View android:layout_width="4.0dp" android:layout_height="0.0dp" />
+                    <LinearLayout android:gravity="center" android:orientation="vertical" android:background="@drawable/vehicle_info_card_bg" android:padding="6.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                        <TextView android:textSize="10.0sp" android:textColor="#99ffffff" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/d5_battery" />
+                        <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="#ffffff" android:id="@id/tv_battery" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="-- %" />
+                    </LinearLayout>
+                    <View android:layout_width="4.0dp" android:layout_height="0.0dp" />
+                    <LinearLayout android:gravity="center" android:orientation="vertical" android:background="@drawable/vehicle_info_card_bg" android:padding="6.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                        <TextView android:textSize="10.0sp" android:textColor="#99ffffff" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/d5_fuel" />
+                        <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="#ffffff" android:id="@id/tv_fuel_level" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="-- %" />
+                    </LinearLayout>
+                </LinearLayout>
+                <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="4.0dp">
+                    <LinearLayout android:gravity="center" android:orientation="vertical" android:background="@drawable/vehicle_info_card_bg" android:padding="6.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                        <TextView android:textSize="10.0sp" android:textColor="#99ffffff" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/d5_external_charge" />
+                        <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="#ffffff" android:id="@id/tv_ext_charging" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="-- kW" />
+                    </LinearLayout>
+                    <View android:layout_width="4.0dp" android:layout_height="0.0dp" />
+                    <LinearLayout android:gravity="center" android:orientation="vertical" android:background="@drawable/vehicle_info_card_bg" android:padding="6.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                        <TextView android:textSize="10.0sp" android:textColor="#99ffffff" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/d5_total_electric" />
+                        <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="#ffffff" android:id="@id/tv_total_elec" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="-- kWh" />
+                    </LinearLayout>
+                    <View android:layout_width="4.0dp" android:layout_height="0.0dp" />
+                    <LinearLayout android:gravity="center" android:orientation="vertical" android:background="@drawable/vehicle_info_card_bg" android:padding="6.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                        <TextView android:textSize="9.0sp" android:textColor="#99ffffff" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/d5_total_fuel" />
+                        <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="#ffffff" android:id="@id/tv_total_fuel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="-- L" />
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

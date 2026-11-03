@@ -1,0 +1,20 @@
+version: 3.0.3
+apkFileName: D5Ui.apk
+usesFramework:
+  ids:
+  - 1
+sdkInfo:
+  minSdkVersion: 24
+  targetSdkVersion: 34
+versionInfo:
+  versionCode: 5
+  versionName: 1.4
+resourcesInfo:
+  packageId: 127
+doNotCompress:
+- arsc
+- jpg
+- png
+- wav
+- assets/dexopt/baseline.prof
+- assets/dexopt/baseline.profm

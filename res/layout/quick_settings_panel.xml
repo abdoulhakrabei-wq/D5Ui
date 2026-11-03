@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.xy.launcher.widget.SwipeDismissFrameLayout ns0:id="@id/qs_root" ns0:background="@null" ns0:layout_width="match_parent" ns0:layout_height="match_parent" ns0:layoutDirection="ltr"
+  xmlns:ns0="http://schemas.android.com/apk/res/android">
+    <View ns0:id="@id/qs_dim_bg" ns0:background="#99000000" ns0:layout_width="match_parent" ns0:layout_height="match_parent" ns0:alpha="0.0" />
+    <LinearLayout ns0:gravity="center" ns0:layout_gravity="center" ns0:orientation="horizontal" ns0:id="@id/qs_panel" ns0:background="@drawable/qs_panel_bg" ns0:paddingTop="16.0dp" ns0:paddingBottom="12.0dp" ns0:layout_width="match_parent" ns0:layout_height="match_parent" ns0:translationY="-1200.0dp" ns0:elevation="16.0dp">
+        <LinearLayout ns0:gravity="center_horizontal" ns0:layout_gravity="center_vertical" ns0:orientation="vertical" ns0:id="@id/qs_tile_wrapper" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:layout_marginStart="16.0dp" ns0:layout_marginEnd="16.0dp">
+            <GridLayout ns0:layout_gravity="center" ns0:id="@id/qs_grid_top" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:rowCount="2" ns0:columnCount="6" ns0:useDefaultMargins="false" ns0:alignmentMode="alignBounds" />
+            <TextView ns0:textSize="13.0sp" ns0:textColor="#ccffffff" ns0:gravity="center" ns0:id="@id/btn_qs_customize" ns0:background="@drawable/qs_tile_bg_off" ns0:layout_width="match_parent" ns0:layout_height="36.0dp" ns0:layout_marginTop="8.0dp" ns0:text="@string/d5_custom_card" />
+        </LinearLayout>
+        <LinearLayout ns0:gravity="center_horizontal" ns0:layout_gravity="center_vertical" ns0:orientation="vertical" ns0:id="@id/qs_slider_wrapper" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:layout_marginEnd="8.0dp">
+            <LinearLayout ns0:gravity="center" ns0:orientation="horizontal" ns0:id="@id/qs_slider_section" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content">
+                <LinearLayout ns0:gravity="center" ns0:orientation="vertical" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:layout_marginEnd="12.0dp">
+                    <FrameLayout ns0:background="@drawable/qs_slider_bg" ns0:clipChildren="false" ns0:layout_width="60.0dp" ns0:layout_height="0.0dp" ns0:layout_weight="1.0">
+                        <SeekBar ns0:layout_gravity="center" ns0:id="@id/qs_volume_slider" ns0:layout_width="180.0dp" ns0:layout_height="60.0dp" ns0:maxHeight="60.0dp" ns0:max="39" ns0:progress="0" ns0:progressDrawable="@drawable/qs_slider_track" ns0:minHeight="60.0dp" ns0:thumb="@drawable/qs_slider_thumb" ns0:rotation="270.0" ns0:layoutDirection="ltr" ns0:paddingStart="0.0dp" ns0:paddingEnd="0.0dp" ns0:splitTrack="false" />
+                        <TextView ns0:textSize="11.0sp" ns0:textStyle="bold" ns0:textColor="#ff333333" ns0:layout_gravity="center|bottom" ns0:id="@id/qs_volume_value" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:layout_marginBottom="8.0dp" ns0:text="--" />
+                    </FrameLayout>
+                    <ImageView ns0:layout_width="22.0dp" ns0:layout_height="22.0dp" ns0:layout_marginTop="6.0dp" ns0:src="@drawable/ic_qs_volume" ns0:scaleType="centerInside" ns0:tint="#bbffffff" />
+                    <TextView ns0:textSize="11.0sp" ns0:textColor="#bbffffff" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:layout_marginTop="2.0dp" ns0:text="@string/d5_media_volume" />
+                </LinearLayout>
+                <LinearLayout ns0:gravity="center" ns0:orientation="vertical" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:layout_marginEnd="12.0dp">
+                    <FrameLayout ns0:background="@drawable/qs_slider_bg" ns0:clipChildren="false" ns0:layout_width="60.0dp" ns0:layout_height="0.0dp" ns0:layout_weight="1.0">
+                        <SeekBar ns0:layout_gravity="center" ns0:id="@id/qs_brightness_slider" ns0:layout_width="180.0dp" ns0:layout_height="60.0dp" ns0:maxHeight="60.0dp" ns0:max="100" ns0:progress="0" ns0:progressDrawable="@drawable/qs_slider_track" ns0:minHeight="60.0dp" ns0:thumb="@drawable/qs_slider_thumb" ns0:rotation="270.0" ns0:layoutDirection="ltr" ns0:paddingStart="0.0dp" ns0:paddingEnd="0.0dp" ns0:splitTrack="false" />
+                        <TextView ns0:textSize="11.0sp" ns0:textStyle="bold" ns0:textColor="#ff333333" ns0:layout_gravity="center|bottom" ns0:id="@id/qs_brightness_value" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:layout_marginBottom="8.0dp" ns0:text="--" />
+                    </FrameLayout>
+                    <ImageView ns0:layout_width="22.0dp" ns0:layout_height="22.0dp" ns0:layout_marginTop="6.0dp" ns0:src="@drawable/ic_qs_brightness" ns0:scaleType="centerInside" ns0:tint="#bbffffff" />
+                    <TextView ns0:textSize="11.0sp" ns0:textColor="#bbffffff" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:layout_marginTop="2.0dp" ns0:text="@string/d5_brightness" />
+                </LinearLayout>
+                <LinearLayout ns0:gravity="center" ns0:orientation="vertical" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:layout_marginEnd="12.0dp">
+                    <FrameLayout ns0:background="@drawable/qs_slider_bg" ns0:clipChildren="false" ns0:layout_width="60.0dp" ns0:layout_height="0.0dp" ns0:layout_weight="1.0">
+                        <SeekBar ns0:layout_gravity="center" ns0:id="@id/qs_instrument_brightness_slider" ns0:layout_width="180.0dp" ns0:layout_height="60.0dp" ns0:maxHeight="60.0dp" ns0:max="10" ns0:progress="0" ns0:progressDrawable="@drawable/qs_slider_track" ns0:minHeight="60.0dp" ns0:thumb="@drawable/qs_slider_thumb" ns0:rotation="270.0" ns0:layoutDirection="ltr" ns0:paddingStart="0.0dp" ns0:paddingEnd="0.0dp" ns0:splitTrack="false" />
+                        <TextView ns0:textSize="11.0sp" ns0:textStyle="bold" ns0:textColor="#ff333333" ns0:layout_gravity="center|bottom" ns0:id="@id/qs_instrument_brightness_value" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:layout_marginBottom="8.0dp" ns0:text="--" />
+                    </FrameLayout>
+                    <ImageView ns0:layout_width="22.0dp" ns0:layout_height="22.0dp" ns0:layout_marginTop="6.0dp" ns0:src="@drawable/ic_qs_dashboard" ns0:scaleType="centerInside" ns0:tint="#bbffffff" />
+                    <TextView ns0:textSize="11.0sp" ns0:textColor="#bbffffff" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:layout_marginTop="2.0dp" ns0:text="@string/d5_instrument_brightness" />
+                </LinearLayout>
+                <LinearLayout ns0:gravity="center" ns0:orientation="vertical" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content">
+                    <FrameLayout ns0:background="@drawable/qs_slider_bg" ns0:clipChildren="false" ns0:layout_width="60.0dp" ns0:layout_height="0.0dp" ns0:layout_weight="1.0">
+                        <SeekBar ns0:layout_gravity="center" ns0:id="@id/qs_nav_volume_slider" ns0:layout_width="180.0dp" ns0:layout_height="60.0dp" ns0:maxHeight="60.0dp" ns0:max="10" ns0:progress="0" ns0:progressDrawable="@drawable/qs_slider_track" ns0:minHeight="60.0dp" ns0:thumb="@drawable/qs_slider_thumb" ns0:rotation="270.0" ns0:layoutDirection="ltr" ns0:paddingStart="0.0dp" ns0:paddingEnd="0.0dp" ns0:splitTrack="false" />
+                        <TextView ns0:textSize="11.0sp" ns0:textStyle="bold" ns0:textColor="#ff333333" ns0:layout_gravity="center|bottom" ns0:id="@id/qs_nav_volume_value" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:layout_marginBottom="8.0dp" ns0:text="--" />
+                    </FrameLayout>
+                    <ImageView ns0:layout_width="22.0dp" ns0:layout_height="22.0dp" ns0:layout_marginTop="6.0dp" ns0:src="@drawable/ic_qs_nav_volume" ns0:scaleType="centerInside" ns0:tint="#bbffffff" />
+                    <TextView ns0:textSize="11.0sp" ns0:textColor="#bbffffff" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:layout_marginTop="2.0dp" ns0:text="@string/d5_navigation_volume" />
+                </LinearLayout>
+            </LinearLayout>
+            <FrameLayout ns0:id="@id/qs_soc_section" ns0:background="@drawable/qs_slider_bg" ns0:clipChildren="false" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginTop="8.0dp">
+                <SeekBar ns0:id="@id/qs_soc_slider" ns0:background="@android:color/transparent" ns0:paddingTop="0.0dp" ns0:paddingBottom="0.0dp" ns0:layout_width="match_parent" ns0:layout_height="match_parent" ns0:maxHeight="200.0dp" ns0:max="70" ns0:progress="25" ns0:progressDrawable="@drawable/qs_slider_track" ns0:minHeight="4.0dp" ns0:thumb="@drawable/qs_slider_thumb" ns0:paddingStart="0.0dp" ns0:paddingEnd="0.0dp" ns0:splitTrack="false" ns0:min="25" />
+                <ImageView ns0:layout_gravity="start|center" ns0:id="@id/qs_soc_icon" ns0:focusable="true" ns0:clickable="true" ns0:layout_width="40.0dp" ns0:layout_height="40.0dp" ns0:src="@drawable/control_soc_set1" ns0:scaleType="centerInside" ns0:tint="#bbffffff" ns0:layout_marginStart="10.0dp" />
+                <TextView ns0:textSize="11.0sp" ns0:textStyle="bold" ns0:textColor="#bbffffff" ns0:layout_gravity="end|center" ns0:id="@id/qs_soc_value" ns0:focusable="false" ns0:clickable="false" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="25%" ns0:layout_marginEnd="8.0dp" />
+            </FrameLayout>
+        </LinearLayout>
+    </LinearLayout>
+</com.xy.launcher.widget.SwipeDismissFrameLayout>
