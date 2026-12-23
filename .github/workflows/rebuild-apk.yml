@@ -1,0 +1,35 @@
+name: Rebuild & Sign APK
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+
+      - name: Setup Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: Download apktool & uber-apk-signer
+        run: |
+          mkdir -p tools
+          curl -L -o tools/apktool.jar https://bitbucket.org/iBotPeaches/apktool/downloads/apktool_2.9.3.jar
+          curl -L -o tools/uber-apk-signer.jar https://github.com/patrickfav/uber-apk-signer/releases/download/v1.3.0/uber-apk-signer-1.3.0.jar
+
+      - name: Rebuild APK
+        run: java -jar tools/apktool.jar b . -o unsigned.apk
+
+      - name: Sign APK
+        run: java -jar tools/uber-apk-signer.jar -a unsigned.apk --allowResign -o signed/
+
+      - name: Upload APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: d5-signed-apk
+          path: signed/*.apk
